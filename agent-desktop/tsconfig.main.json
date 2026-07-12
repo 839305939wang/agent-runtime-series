@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node", "vitest/globals"],
+    "outDir": "dist/main",
+    "rootDir": ".",
+    "declaration": true
+  },
+  "include": ["main.ts", "electron/**/*.ts", "shared/**/*.ts"]
+}

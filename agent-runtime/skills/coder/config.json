@@ -1,0 +1,11 @@
+{
+  "name": "coder",
+  "description": "Coding and code-review skill",
+  "allowedTools": [
+    "get_current_time",
+    "read_file",
+    "add_numbers",
+    "multiply_numbers",
+    "mcp__search_docs"
+  ]
+}

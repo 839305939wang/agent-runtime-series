@@ -1,0 +1,9 @@
+{
+  "name": "researcher",
+  "description": "Research and fact-checking skill",
+  "allowedTools": [
+    "get_current_time",
+    "read_file",
+    "mcp__search_docs"
+  ]
+}
